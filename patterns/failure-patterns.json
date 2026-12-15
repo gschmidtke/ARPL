@@ -47,7 +47,13 @@
       "id": "FP06",
       "name": "Correct model, unusable schedule or data",
       "meaning": "Values exist but can't be scheduled, totalled or extracted.",
-      "evidence_kind": "observed"
+      "evidence_kind": "observed",
+      "evidence": [
+        {
+          "note": "2026-12-14: a Material Takeoff of Generic Models stays empty for a mesh DirectShape (no solids), although each mesh carries a material. Specified materials were carried as Material-type type parameters instead (ARPL-GEO-0006).",
+          "intake": "IN-0038"
+        }
+      ]
     },
     {
       "id": "FP07",
@@ -443,6 +449,10 @@
         {
           "note": "2026-11-17, Revit 2024: a name-based write of 'Comments' to the one Level element that was tried failed with 'no parameter named Comments'; the bridge left no transaction behind. Observed on that element only; no claim about every Level or category. For a neutral write probe the run used the built-in Project Name parameter (PROJECT_NAME) of Project Information instead, which every project has.",
           "intake": "IN-0037"
+        },
+        {
+          "note": "2026-12-14: a dictionary of materials keyed by name threw a duplicate-key exception: the default template holds two materials with the same name. Group by name, or look up the one material needed (ARPL-GEO-0006).",
+          "intake": "IN-0038"
         }
       ]
     },
@@ -1145,6 +1155,12 @@
         "DirectShape.SetShape",
         "TessellatedShapeBuilder",
         "TessellatedFace"
+      ],
+      "evidence": [
+        {
+          "note": "2026-12-14: related FP83: with Target Mesh, per-face materials collapse to the first face's material; build one mesh per material (ARPL-GEO-0006).",
+          "intake": "IN-0038"
+        }
       ]
     },
     {
@@ -1546,6 +1562,64 @@
           "intake": "IN-0037"
         }
       ]
+    },
+    {
+      "id": "FP83",
+      "name": "Mesh build keeps only the first face's material",
+      "meaning": "TessellatedShapeBuilder with Target Mesh merges everything one builder builds into a single Mesh, and that Mesh carries one material: the first face's. Per-face material ids on the other faces are lost without warning, so a multi-material object displays in one colour. Defence: one builder per material, concatenate the geometry lists for SetShape, then read Mesh.MaterialElementId and NumTriangles per mesh back from the element.",
+      "found_by": "exported image in one colour; reading the element geometry showed one Mesh with one material",
+      "api_terms": [
+        "TessellatedShapeBuilder",
+        "TessellatedShapeBuilderTarget.Mesh",
+        "TessellatedFace",
+        "Mesh.MaterialElementId",
+        "DirectShape.SetShape"
+      ],
+      "contributors": [
+        "Gottfried Schmidtke with Claude"
+      ],
+      "status": "candidate",
+      "revit_versions": "2024",
+      "intake": "IN-0038",
+      "related": "FP66 (DirectShape material is built into its geometry)",
+      "evidence_kind": "observed"
+    },
+    {
+      "id": "FP84",
+      "name": "DirectShape.CreateElementInstance returns null without a library definition",
+      "meaning": "Creating a typed DirectShape instance with DirectShape.CreateElementInstance(doc, typeId, category, definitionId, transform) returns null, with no exception, when the definition id is not registered in the document's DirectShapeLibrary. The next call on the instance then fails with a NullReferenceException far from the cause. Defence: DirectShapeLibrary.GetDirectShapeLibrary(doc).AddDefinitionType(definitionId, typeId) first, and check the returned instance for null.",
+      "found_by": "null check in a dry-run probe",
+      "api_terms": [
+        "DirectShape.CreateElementInstance",
+        "DirectShapeLibrary.AddDefinitionType",
+        "DirectShapeType.Create"
+      ],
+      "contributors": [
+        "Gottfried Schmidtke with Claude"
+      ],
+      "status": "candidate",
+      "revit_versions": "2024",
+      "intake": "IN-0038",
+      "evidence_kind": "observed"
+    },
+    {
+      "id": "FP85",
+      "name": "Exported image shows the user's selection highlight",
+      "meaning": "Document.ExportImage draws the current UI selection: an element the user selected appears translucent in the selection colour, and the agent reads it as a material or transparency fault. Defence: read uidoc.Selection before an image export used as evidence and clear it (or export a view not active in the UI), and check the material and appearance data before changing them.",
+      "found_by": "the appearance asset was opaque with the right colour; uidoc.Selection held the element",
+      "api_terms": [
+        "Document.ExportImage",
+        "ImageExportOptions",
+        "Selection.GetElementIds",
+        "Selection.SetElementIds"
+      ],
+      "contributors": [
+        "Gottfried Schmidtke with Claude"
+      ],
+      "status": "candidate",
+      "revit_versions": "2024",
+      "intake": "IN-0038",
+      "evidence_kind": "observed"
     }
   ]
 }

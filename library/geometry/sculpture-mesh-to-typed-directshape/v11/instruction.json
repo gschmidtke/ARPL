@@ -1,0 +1,4 @@
+{
+  "version": "v11",
+  "instruction": "Three Material-type type parameters (hair, skin, eyes) as shared parameters in a new file: switch Application.SharedParametersFilename to it, create definitions, bind a TypeBinding to Generic Models in GroupTypeId.Materials, restore the previous file name in finally; set values; add fields to the schedule. First attempt built a name dictionary of all materials"
+}
