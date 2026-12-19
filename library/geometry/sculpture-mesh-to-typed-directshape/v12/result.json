@@ -1,0 +1,5 @@
+{
+  "result": "Exported image: whole head translucent cyan",
+  "problem": "The element was selected in the user's Revit window; ExportImage draws the selection highlight (FP85)",
+  "found_by": "reading the appearance asset (opaque, correct colour), then uidoc.Selection"
+}

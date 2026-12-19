@@ -1,0 +1,5 @@
+{
+  "result": "Five meshes, one per material, triangle counts match; hair, skin and blue irises display",
+  "problem": "Realistic view brightens strongly: a diffuse grey of 112 shows almost white",
+  "found_by": "exported image"
+}

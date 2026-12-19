@@ -1,0 +1,4 @@
+{
+  "version": "v12",
+  "instruction": "Recolour (owner: blue eyes, black hair, ashy grey skin). The source 'Eyes' material is also used by the ear and mouth parts, so a new iris material is assigned by source object name only. Appearance: duplicate a Generic appearance asset per material, edit generic_diffuse and generic_glossiness in AppearanceAssetEditScope (type names in Autodesk.Revit.DB.Visual must be fully qualified in the bridge)"
+}

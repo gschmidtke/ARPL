@@ -1,0 +1,4 @@
+{
+  "version": "v05",
+  "instruction": "Export 3D views with ExportImage, ZoomType FitToPage; then levels and grids hidden, section box around the head"
+}
