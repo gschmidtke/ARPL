@@ -1,0 +1,5 @@
+{
+  "result": "Rebar Cover (CLEAR_COVER) is a built-in parameter of every Generic Model, because the category can host rebar; value comes from the template",
+  "problem": "Not set by the agent; harmless; a category without rebar hosting (for example Specialty Equipment) would avoid it",
+  "found_by": "reading the element parameters"
+}

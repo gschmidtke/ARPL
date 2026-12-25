@@ -1,0 +1,5 @@
+{
+  "result": "CreateElementInstance returned null",
+  "problem": "The definition id must be registered in DirectShapeLibrary first (FP84)",
+  "found_by": "null check in a dry run"
+}

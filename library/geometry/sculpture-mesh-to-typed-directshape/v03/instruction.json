@@ -1,0 +1,4 @@
+{
+  "version": "v03",
+  "instruction": "Create a folder on the user's computer from Revit (Directory.CreateDirectory), ask the user for access to only that folder, write one binary file there, read it in Revit with File.ReadAllBytes"
+}

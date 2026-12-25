@@ -1,0 +1,5 @@
+{
+  "result": "Duplicate key exception: the template holds two materials with the same name; fixed by grouping by name",
+  "problem": "Name-based lookup ambiguity (FP31)",
+  "found_by": "exception message"
+}

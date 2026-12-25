@@ -1,0 +1,4 @@
+{
+  "version": "v08",
+  "instruction": "Owner: the goal is a native element that carries parameters for downstream specs (materials, type marks). Untyped DirectShapes have no type, so no type parameters. Rebuilt as DirectShapeType + DirectShape.CreateElementInstance"
+}
