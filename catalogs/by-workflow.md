@@ -24,6 +24,7 @@ Primary entry for Revit users and developers: what area of Revit the work touche
 | [ARPL-GEO-0003](../library/geometry/wall-and-footing-corner-joins/) Footing corner notches | 2 | W4 | candidate |
 | [ARPL-GEO-0004](../library/geometry/concept-model-from-neutral-spec-staged-build/) Concept model from a neutral spec: staged, idempotent build with visual gates | 2 | W4 | candidate |
 | [ARPL-GEO-0005](../library/geometry/masterplan-from-neutral-rebuild-package/) Masterplan from a neutral rebuild package: floors, DirectShape envelopes and domain-based grids | 2 | W4 | candidate |
+| [ARPL-GEO-0006](../library/geometry/sculpture-mesh-to-typed-directshape/) Sculpture mesh from Blender to one typed DirectShape that carries spec parameters and per-material appearance | 2 | W1 | candidate |
 
 ## family-authoring: Families, types, nested content, reference planes
 
@@ -47,6 +48,7 @@ Primary entry for Revit users and developers: what area of Revit the work touche
 | [ARPL-CHG-0004](../library/model-change/insulation-material-swap-by-type-parameters/) Swap an insulation material model-wide by type parameters; keep the old variant as a family copy | 2 | W5 | candidate |
 | [ARPL-CON-0001](../library/connectors-systems/equipment-power-connector-with-load-data/) Power connector without load parameters | 3 | W1 | candidate |
 | [ARPL-CON-0002](../library/connectors-systems/residential-branch-circuits-from-confirmed-layout/) Residential branch circuits from a confirmed layout | 3 | W3 | candidate |
+| [ARPL-GEO-0006](../library/geometry/sculpture-mesh-to-typed-directshape/) Sculpture mesh from Blender to one typed DirectShape that carries spec parameters and per-material appearance | 2 | W1 | candidate |
 | [ARPL-PAR-0001](../library/parameters-data/material-description-keynote-governance/) Governed material Descriptions and Keynotes | 2 | W7 | candidate |
 | [ARPL-PAR-0002](../library/parameters-data/one-shared-parameter-file-per-company/) One shared parameter file per company: find every candidate, choose one master, edit it byte-exact, keep project parameters in a project group | 2 | W7 | candidate |
 | [ARPL-PAR-0003](../library/parameters-data/loin-instance-schedule-mirror-parameters-and-instance-key/) LOIN instance schedule per discipline: mirror category values into project parameters and give every instance a contractor key (discipline, element code, room or level, number) | 2 | W7 | candidate |
@@ -102,6 +104,7 @@ Primary entry for Revit users and developers: what area of Revit the work touche
 | [ARPL-DOC-0002](../library/documentation/dimension-style-in-trade-units/) Project units round framing dimensions | 1 | W6 | candidate |
 | [ARPL-DOC-0004](../library/documentation/detail-annotation-at-the-element/) Detail annotation at the element: grouped notes, shoulder leaders, no crossings | 2 | W6 | candidate |
 | [ARPL-DOC-0005](../library/documentation/drafting-view-detail-from-the-model/) Construction detail as a drafting view derived from the model | 2 | W6 | candidate |
+| [ARPL-GEO-0006](../library/geometry/sculpture-mesh-to-typed-directshape/) Sculpture mesh from Blender to one typed DirectShape that carries spec parameters and per-material appearance | 2 | W1 | candidate |
 | [ARPL-VIEW-0001](../library/views-graphics/crop-overridden-by-scope-box/) Crops silently ignored | 1 | W6 | candidate |
 | [ARPL-VIEW-0002](../library/views-graphics/section-view-direction/) Section looking the wrong way | 1 | W6 | candidate |
 
@@ -170,6 +173,12 @@ Primary entry for Revit users and developers: what area of Revit the work touche
 | [ARPL-PLH-0002](../library/placement-hosting/door-swing-verified-by-geometry/) Door swing reported correct without a test | 2 | W4 | candidate |
 | [ARPL-QA-0001](../library/validation-qaqc/layout-preview-as-review-step/) Layout preview as a review step | 2 | W8 | candidate |
 | [ARPL-QA-0002](../library/validation-qaqc/loin-completeness-from-instance-parameter-schedule/) LOIN completeness snapshot from an exported instance-parameter schedule: fill rate per model, field and category, family elements only | 2 | W7 | candidate |
+
+## interoperability: IFC, DWG, SAT, JSON, external databases
+
+| Pack | Level | Work class | Status |
+|---|---|---|---|
+| [ARPL-GEO-0006](../library/geometry/sculpture-mesh-to-typed-directshape/) Sculpture mesh from Blender to one typed DirectShape that carries spec parameters and per-material appearance | 2 | W1 | candidate |
 
 ## model-administration: Worksets, naming, standards, warnings, cleanup
 

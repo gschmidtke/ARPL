@@ -1,0 +1,5 @@
+{
+  "result": "Empty",
+  "problem": "Material takeoffs read solid geometry; a mesh DirectShape reports no material quantities",
+  "found_by": "reading the schedule body"
+}

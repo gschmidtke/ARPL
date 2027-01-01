@@ -1,0 +1,5 @@
+{
+  "result": "Opaque, but one colour everywhere",
+  "problem": "Target Mesh merged all face sets into one Mesh carrying the first face's material (FP83)",
+  "found_by": "reading Mesh.MaterialElementId per mesh: one mesh, one material"
+}

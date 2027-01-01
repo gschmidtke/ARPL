@@ -1,0 +1,4 @@
+{
+  "result": "2.2 MB file read in one call",
+  "found_by": "(reproduces ARPL-GEO-0005 rule 1)"
+}

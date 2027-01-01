@@ -1,0 +1,5 @@
+{
+  "result": "Head a few pixels high in a 1000 px image",
+  "problem": "FitToPage fits the whole model extent (level datums, other elements), not the section box",
+  "found_by": "looking at the exported image"
+}

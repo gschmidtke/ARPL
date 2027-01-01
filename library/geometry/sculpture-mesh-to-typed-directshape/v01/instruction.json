@@ -1,0 +1,4 @@
+{
+  "version": "v01",
+  "instruction": "Read the .blend file in the agent's workspace with Blender's Python module (bpy): list objects, face counts and materials, render a preview; decimate each object to a triangle budget (about 350k faces down to about 98k: face kept dense, hair and beard reduced most), triangulate, weld, export per object with its material name"
+}

@@ -58,6 +58,7 @@ Learn from what went wrong: each pack is listed under the failure patterns it re
 | [ARPL-GEO-0003](../library/geometry/wall-and-footing-corner-joins/) Footing corner notches | 2 | W4 | candidate |
 | [ARPL-GEO-0004](../library/geometry/concept-model-from-neutral-spec-staged-build/) Concept model from a neutral spec: staged, idempotent build with visual gates | 2 | W4 | candidate |
 | [ARPL-GEO-0005](../library/geometry/masterplan-from-neutral-rebuild-package/) Masterplan from a neutral rebuild package: floors, DirectShape envelopes and domain-based grids | 2 | W4 | candidate |
+| [ARPL-GEO-0006](../library/geometry/sculpture-mesh-to-typed-directshape/) Sculpture mesh from Blender to one typed DirectShape that carries spec parameters and per-material appearance | 2 | W1 | candidate |
 | [ARPL-LNK-0001](../library/links-coordinates/shared-coordinates-before-splitting-a-campus/) Set shared coordinates on an authority building, then split a campus model into per-building files | 2 | W5 | candidate |
 | [ARPL-PLH-0001](../library/placement-hosting/hosted-insert-sill-height-explicit/) Windows placed at sill 0 | 1 | W4 | candidate |
 | [ARPL-VIEW-0001](../library/views-graphics/crop-overridden-by-scope-box/) Crops silently ignored | 1 | W6 | candidate |
@@ -67,6 +68,7 @@ Learn from what went wrong: each pack is listed under the failure patterns it re
 | Pack | Level | Work class | Status |
 |---|---|---|---|
 | [ARPL-ASM-0006](../library/assemblies-fabrication/sloped-roof-assembly-component-families/) Sloped roof assembly from component families | 2 | W3 | candidate |
+| [ARPL-GEO-0006](../library/geometry/sculpture-mesh-to-typed-directshape/) Sculpture mesh from Blender to one typed DirectShape that carries spec parameters and per-material appearance | 2 | W1 | candidate |
 | [ARPL-PAR-0001](../library/parameters-data/material-description-keynote-governance/) Governed material Descriptions and Keynotes | 2 | W7 | candidate |
 | [ARPL-PAR-0003](../library/parameters-data/loin-instance-schedule-mirror-parameters-and-instance-key/) LOIN instance schedule per discipline: mirror category values into project parameters and give every instance a contractor key (discipline, element code, room or level, number) | 2 | W7 | candidate |
 | [ARPL-SCH-0002](../library/schedules-quantities/bom-needs-governed-parameters/) Cost per type can't carry a BOM | 2 | W7 | candidate |
@@ -216,6 +218,7 @@ Learn from what went wrong: each pack is listed under the failure patterns it re
 | Pack | Level | Work class | Status |
 |---|---|---|---|
 | [ARPL-GEO-0005](../library/geometry/masterplan-from-neutral-rebuild-package/) Masterplan from a neutral rebuild package: floors, DirectShape envelopes and domain-based grids | 2 | W4 | candidate |
+| [ARPL-GEO-0006](../library/geometry/sculpture-mesh-to-typed-directshape/) Sculpture mesh from Blender to one typed DirectShape that carries spec parameters and per-material appearance | 2 | W1 | candidate |
 | [ARPL-PAR-0002](../library/parameters-data/one-shared-parameter-file-per-company/) One shared parameter file per company: find every candidate, choose one master, edit it byte-exact, keep project parameters in a project group | 2 | W7 | candidate |
 
 ## FP32: Posted command assumed immediate
@@ -403,6 +406,7 @@ Learn from what went wrong: each pack is listed under the failure patterns it re
 | Pack | Level | Work class | Status |
 |---|---|---|---|
 | [ARPL-CHG-0004](../library/model-change/insulation-material-swap-by-type-parameters/) Swap an insulation material model-wide by type parameters; keep the old variant as a family copy | 2 | W5 | candidate |
+| [ARPL-GEO-0006](../library/geometry/sculpture-mesh-to-typed-directshape/) Sculpture mesh from Blender to one typed DirectShape that carries spec parameters and per-material appearance | 2 | W1 | candidate |
 
 ## FP67: Scale change leaves paper-sized annotation behind
 
@@ -463,4 +467,22 @@ Learn from what went wrong: each pack is listed under the failure patterns it re
 | Pack | Level | Work class | Status |
 |---|---|---|---|
 | [ARPL-LNK-0003](../library/links-coordinates/restore-cloud-link-to-matrix-state/) Restore a cloud link to the state its link matrix defines: identity by cloud GUID, move back un-shared links and report their Shared Site, never move a shared link, no dialogs | 2 | W7 | candidate |
+
+## FP83: Mesh build keeps only the first face's material
+
+| Pack | Level | Work class | Status |
+|---|---|---|---|
+| [ARPL-GEO-0006](../library/geometry/sculpture-mesh-to-typed-directshape/) Sculpture mesh from Blender to one typed DirectShape that carries spec parameters and per-material appearance | 2 | W1 | candidate |
+
+## FP84: DirectShape.CreateElementInstance returns null without a library definition
+
+| Pack | Level | Work class | Status |
+|---|---|---|---|
+| [ARPL-GEO-0006](../library/geometry/sculpture-mesh-to-typed-directshape/) Sculpture mesh from Blender to one typed DirectShape that carries spec parameters and per-material appearance | 2 | W1 | candidate |
+
+## FP85: Exported image shows the user's selection highlight
+
+| Pack | Level | Work class | Status |
+|---|---|---|---|
+| [ARPL-GEO-0006](../library/geometry/sculpture-mesh-to-typed-directshape/) Sculpture mesh from Blender to one typed DirectShape that carries spec parameters and per-material appearance | 2 | W1 | candidate |
 

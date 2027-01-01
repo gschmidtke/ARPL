@@ -1,0 +1,4 @@
+{
+  "version": "v04",
+  "instruction": "One DirectShape per Blender object: TessellatedShapeBuilder (Target Mesh, Fallback Salvage), per-face material ids, GetGeometricalObjects() called once for the report and again for SetShape"
+}

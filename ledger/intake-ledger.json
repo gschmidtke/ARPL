@@ -850,6 +850,28 @@
       ],
       "reviewed_by": "Claude (curator); same occupant as BAUMEISTER, the author of the lessons (disclosed)",
       "closed": "2026-11-17"
+    },
+    {
+      "entry_id": "IN-0038",
+      "received": "2026-12-14",
+      "contributor": {
+        "name": "Gottfried Schmidtke",
+        "github": "gschmidtke",
+        "with": "Claude, owner present"
+      },
+      "source": "owner session 2026-12-14: Blender sculpture translated into a native Revit 2024 element through the bridge (bridge-run lessons rule)",
+      "submitted": "Full session: Blender mesh read and decimated in the agent workspace, payload as a file, DirectShapes per object, image-export framing, owner correction to the goal (spec parameters), typed DirectShape, material type parameters, per-material appearance, recolour",
+      "files": [],
+      "status": "filed",
+      "decision": "Filed as candidate. New pack ARPL-GEO-0006 (15 iterations). New FP83 (Mesh build keeps only the first face's material), FP84 (CreateElementInstance returns null without a library definition), FP85 (exported image shows the selection highlight). Evidence added to FP06 (no material takeoff from mesh), FP31 (duplicate material names in the template) and FP66 (related FP83). Reproduces ARPL-GEO-0005 rules 1 and 3 for a mesh source. No project names, element ids or private paths. Curator is the same occupant as the author (disclosed).",
+      "resulting_ids": [
+        "ARPL-GEO-0006",
+        "FP83",
+        "FP84",
+        "FP85"
+      ],
+      "reviewed_by": "Claude (curator); same occupant as the author of the lessons (disclosed)",
+      "closed": "2026-12-14"
     }
   ]
 }

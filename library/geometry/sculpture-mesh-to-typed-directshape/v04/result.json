@@ -1,0 +1,5 @@
+{
+  "result": "InvalidOperationException with an empty message",
+  "problem": "The build result hands over its geometry only once",
+  "found_by": "try/catch with stack trace in a dry run (reproduces ARPL-GEO-0005 rule 3)"
+}

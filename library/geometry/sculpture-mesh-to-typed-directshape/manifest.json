@@ -1,0 +1,102 @@
+{
+  "id": "ARPL-GEO-0006",
+  "revision": 1,
+  "title": "Sculpture mesh from Blender to one typed DirectShape that carries spec parameters and per-material appearance",
+  "use_when": [
+    "An organic sculpted object (statue, bust, ornament, themed figure) modelled in Blender or another mesh tool must become a native Revit element",
+    "The element has to carry type data for downstream specifications: Type Mark, Description, Keynote and specified materials",
+    "A dense mesh with several materials must display each material in Shaded and Realistic views",
+    "A mesh payload is too large to embed in a code-execution call"
+  ],
+  "not_for": [
+    "Geometry that must stay editable or parametric in Revit (model it as a family instead)",
+    "Joins, cuts, voids or material takeoffs with measured area and volume: mesh geometry gives none (needs closed solids)",
+    "Rhino or CAD solids that can enter as closed solids or through a family (see ARPL-GEO-0005 for closed envelopes)"
+  ],
+  "api_terms": [
+    "TessellatedShapeBuilder",
+    "TessellatedShapeBuilderTarget.Mesh",
+    "TessellatedShapeBuilderFallback.Salvage",
+    "TessellatedShapeBuilderResult.GetGeometricalObjects",
+    "TessellatedFace",
+    "DirectShapeType.Create",
+    "DirectShapeType.SetShape",
+    "DirectShapeLibrary.AddDefinitionType",
+    "DirectShape.CreateElementInstance",
+    "DirectShape.SetTypeId",
+    "DirectShape.SetShape",
+    "Mesh.MaterialElementId",
+    "Material.Create",
+    "AppearanceAssetElement.Duplicate",
+    "Autodesk.Revit.DB.Visual.AppearanceAssetEditScope",
+    "AssetPropertyDoubleArray4d.SetValueAsColor",
+    "ExternalDefinitionCreationOptions",
+    "SpecTypeId.Reference.Material",
+    "TypeBinding",
+    "GroupTypeId.Materials",
+    "ViewSchedule.CreateMaterialTakeoff",
+    "View3D.SetSectionBox",
+    "View3D.CropBox",
+    "Document.ExportImage",
+    "ImageExportOptions",
+    "Selection.SetElementIds"
+  ],
+  "level": 2,
+  "work_class": "W1",
+  "workflows": [
+    "geometry",
+    "interoperability",
+    "parameters-data",
+    "views-graphics"
+  ],
+  "disciplines": [
+    "architecture",
+    "themed-entertainment"
+  ],
+  "roles": [
+    "modeler",
+    "bim-specialist"
+  ],
+  "project_types": [
+    "generic"
+  ],
+  "phases": [
+    "generic"
+  ],
+  "revit_versions_tested": [
+    "2024"
+  ],
+  "environment": {
+    "revit_version": "2024.3 (24.3.60.12)",
+    "tool": "RevitBridge MCP with run_csharp (Roslyn 4.8, C# 12)",
+    "agent": "Claude (Anthropic)",
+    "source": "Blender 5.x scene of a sculpted bust: 14 mesh objects, about 350k faces, 4 materials; read and decimated with Blender's Python module (bpy) in the agent's workspace",
+    "payload": "one binary mesh file (2.2 MB) written to a folder on the user's computer and read in Revit with File.ReadAllBytes",
+    "model": "new empty project from the default template, owner R&D",
+    "verification": "Document.ExportImage of two dedicated 3D views, compared with a Blender render; mesh materials read back per Mesh"
+  },
+  "failure_patterns": [
+    "FP05",
+    "FP06",
+    "FP31",
+    "FP66",
+    "FP83",
+    "FP84",
+    "FP85"
+  ],
+  "status": "candidate",
+  "contributors": [
+    "Gottfried Schmidtke with Claude"
+  ],
+  "recorded": "2026-12-14",
+  "changelog": [
+    {
+      "revision": 1,
+      "date": "2026-12-14",
+      "change": "First recorded (IN-0038, owner session; curator is the same occupant as the author, disclosed). Reproduces ARPL-GEO-0005 rules 1 and 3 (payload as file; read GetGeometricalObjects once) for a mesh source.",
+      "contributors": [
+        "Gottfried Schmidtke with Claude"
+      ]
+    }
+  ]
+}

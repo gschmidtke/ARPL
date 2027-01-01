@@ -1,0 +1,4 @@
+{
+  "version": "v06",
+  "instruction": "Fit each 3D view's crop box to the section box corners projected into the crop box transform; CropBoxActive true, CropBoxVisible false"
+}

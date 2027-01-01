@@ -1,0 +1,4 @@
+{
+  "version": "v09",
+  "instruction": "DirectShapeLibrary.AddDefinitionType(name, typeId), then CreateElementInstance and SetTypeId; old untyped parts deleted"
+}

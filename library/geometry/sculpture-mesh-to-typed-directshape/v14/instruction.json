@@ -1,0 +1,4 @@
+{
+  "version": "v14",
+  "instruction": "One TessellatedShapeBuilder per material, geometry lists concatenated, SetShape on type and instance"
+}

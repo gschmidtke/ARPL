@@ -1,0 +1,5 @@
+{
+  "result": "Not run",
+  "problem": "Embedding mesh data in code is too large and too costly per call",
+  "found_by": "size estimate before the first call"
+}

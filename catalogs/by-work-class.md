@@ -14,6 +14,7 @@ Work class = what drives the result; it decides the preview and the proof of 'do
 | [ARPL-FAM-0003](../library/family-authoring/family-template-hidden-geometry/) Template with hidden geometry | 1 | W1 | candidate |
 | [ARPL-FAM-0004](../library/family-authoring/annotation-family-version-and-reload/) Annotation family from a newer Revit version | 2 | W1 | candidate |
 | [ARPL-FAM-0005](../library/family-authoring/parametric-component-families-for-wall-panels/) Component families for a wall panel | 2 | W1 | candidate |
+| [ARPL-GEO-0006](../library/geometry/sculpture-mesh-to-typed-directshape/) Sculpture mesh from Blender to one typed DirectShape that carries spec parameters and per-material appearance | 2 | W1 | candidate |
 
 ## W2: Adaptive / form-driven geometry (driven by a rig)
 

@@ -1,0 +1,5 @@
+{
+  "result": "14 parts, 98k triangles, 4 materials; preview render matches the sculpture",
+  "problem": "Heavy decimation of the hair (112k to 12k faces) leaves a jagged crest in Revit",
+  "found_by": "comparing the Revit export with the Blender render"
+}
